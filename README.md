@@ -1,6 +1,8 @@
 # Беспроводной Android Auto на Geely Monjaro (ОД) без прошивки
 
-> **EN:** Wireless Android Auto on the stock head unit of Geely Monjaro (Russian official-dealer cars, ECARX KX11, Android 9) without flashing: installs [Open Headunit](https://github.com/andreknieriem/open-headunit) via ADB from the engineering menu and enables the unit's Wi-Fi module. Scripts download the APK from the author's GitHub and verify SHA-256. Instructions below are in Russian.
+> **Поставляется как есть, без поддержки и обновлений.** Всё, что вы делаете с автомобилем, — на ваш риск.
+
+> **EN:** Wireless Android Auto on the stock head unit of Geely Monjaro (Russian official-dealer cars, ECARX KX11, Android 9) without flashing: installs [Open Headunit](https://github.com/andreknieriem/open-headunit) via ADB from the engineering menu and enables the unit's Wi-Fi module. Scripts download the APK from the author's GitHub and verify SHA-256. Instructions below are in Russian. Provided as is, unmaintained, no support.
 
 
 Пакет ставит на штатное ГУ одно приложение — **Open Headunit** (открытый код, [github.com/andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit)) — и включает Wi-Fi модуль ГУ. После этого телефон на Android подключается к машине **без провода**: на центральном экране Android Auto с Яндекс Навигатором, Картами, Музыкой, звонками и голосовым ассистентом.
@@ -195,9 +197,9 @@ Wi-Fi модуль включается той же командой, что и 
 
 ---
 
-## Обратная связь
+## Поддержки нет
 
-Работает или нет на вашей машине — напишите в **[Issues](../../issues)**: модель/год, версия прошивки ГУ (её показывает `install.bat`), телефон, версия Android Auto. Так список проверенных связок будет пополняться. Поддержка «как есть», без гарантий.
+Пакет поставляется **как есть**: автор не сопровождает его, не отвечает на вопросы и не выпускает обновлений. Issues отключены. Если что-то не работает — используйте `get-logs.bat` и разбирайтесь самостоятельно или сделайте форк и доработайте.
 
 ## Лицензии и ссылки
 
